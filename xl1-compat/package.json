@@ -21,8 +21,8 @@
     "@xyo-network/wallet": "5.3.30",
     "@xyo-network/xl1-protocol": "1.26.34",
     "@xyo-network/xl1-protocol-model": "1.26.34",
-    "@xyo-network/xl1-protocol-sdk": "1.26.34",
-    "@xyo-network/xl1-rpc": "1.26.34",
+    "@xyo-network/xl1-protocol-sdk": "4.0.12",
+    "@xyo-network/xl1-rpc": "4.0.11",
     "@xyo-network/xl1-rpc-server": "1.26.34"
   }
 }
